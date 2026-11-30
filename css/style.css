@@ -39,6 +39,10 @@ html {
     scroll-behavior: smooth;
 }
 
+*{
+    font-family: "Patrick Hand", cursive;
+}
+
 body {
     background-color: var(--bg);
     color: var(--text);

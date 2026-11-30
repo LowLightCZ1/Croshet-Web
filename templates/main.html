@@ -6,15 +6,29 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{title}</title>
     <link rel="stylesheet" href="css/style.css">
+    <!-- FAVICON SECTION -->
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <!--------------------->
 </head>
 
 <body>
     <header>
+        <!-- Logo pill – left -->
+        <a href="index.php?a=lucinka_crochet" id="logo">Lucinka Crochet</a>
 
-        <div id="pathTags">
+        <div class="header-spacer"></div>
+
+        <!-- Nav pill – right -->
+        <nav id="pathTags">
             <a href="index.php?a=lucinka_crochet" class="{active_lucinka_crochet}">Lucinka Crochet</a>
             <a href="index.php?a=cenik" class="{active_cenik}">{pricing}</a>
             <a href="index.php?a=kontakt" class="{active_kontakt}">{contacts}</a>
+        </nav>
+
+        <!-- Two dot buttons -->
+        <div class="header-dots">
+            <button class="header-dot" aria-label="Instagram" title="Instagram"></button>
+            <button class="header-dot" aria-label="Facebook" title="Facebook"></button>
         </div>
     </header>
     <main>

@@ -1,12 +1,14 @@
 {
   "_site": {
-    "logo": "img/logo.png",
+    "logo": "img/Profile-photot-2.jpg",
     "pricing": "Ceník",
     "contacts": "Kontakt"
   },
   "lucinka_crochet": {
     "template": "home",
-    "title": "Lucinka Crochet"
+    "title": "Lucinka Crochet",
+    "name" : "_craftyvibes_1_crochet_art",
+    "bio" : "..."
   },
   "cenik": {
     "template": "price",
